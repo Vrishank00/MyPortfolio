@@ -1,0 +1,108 @@
+{
+  "basics": {
+    "name": "Vrishank Mahajan",
+    "title": "Digital Strategy Consultant",
+    "fullTitle": "Digital Strategy Consultant | Enterprise Architect | Technology Strategy | IT Operating Model | CIO Advisory | IT M&A",
+    "summary": "As a Digital Strategy Consultant at Deloitte, I consult organizations to build their digital strategy. I am a seasoned consultant and certified Enterprise Architect at Deloitte's Digital Strategy practice, based in Gurgaon, India, bringing over 4 years of expertise in projects in India & Middle East of Digital Strategy development, IT Operating Model Design, Enterprise Architecture, IT Mergers & Acquisitions, and Post-Merger Integration Strategy.",
+    "location": "Gurugram, Haryana, India",
+    "email": "vrishank00@gmail.com",
+    "phone": "09650010338",
+    "links": [
+      "https://www.linkedin.com/in/vrishankmahajandigital"
+    ]
+  },
+  "experience": [
+    {
+      "company": "Deloitte India",
+      "role": "Digital Strategy Consultant",
+      "dates": "June 2025 - Present (10 months)",
+      "location": "Gurugram, Haryana, India",
+      "responsibilities": [
+        "Responsible for Enterprise Architecture and IT strategy engagements in the middle east region",
+        "Skills in crafting IT Strategy roadmaps and IT Operating Model using industry frameworks like ITIL, COBIT and APQC in multiple industries",
+        "Craft Enterprise Architecture design and roadmaps for enabling cost optimization in terms of people, process & technology using the TOGAF industry standard framework."
+      ],
+      "projects": [
+        "Enterprise Architecture Office Operationalization & Implementation for one of the biggest bank of Kingdom of Saudi Arabia, Riyadh (August 25 - April 26)",
+        "Application Assessment, Technology Vendor Evaluation & Selection for one of India's largest diversified conglomerates (June to August 25)"
+      ]
+    },
+    {
+      "company": "PwC India",
+      "role": "Digital Strategy Consultant",
+      "subRole": "Technology Consultant Intern (6 months)",
+      "dates": "January 2022 - June 2025 (3 years 6 months)",
+      "location": "Gurugram, Haryana, India",
+      "projects": [
+        "IT Operating Model Design and Operationalization of one of UAE Government's biggest Healthcare Regulator",
+        "Digital Strategy Road map and Digital Operating Model Development for one of India's biggest Real Estate Developer",
+        "Digital Strategy Road map and Digital Operating Model Development for an Indian FMCG organisation",
+        "IT Service Management Future Proofing Exercise for one of India's largest Airport Operator",
+        "Turnaround Transformation Execution Roadmap for one of India's leading Home Textile organisation with the sole purpose to help increase their EBIDTA",
+        "Digital Strategy Road map, Enterprise Architecture Roadmap and Digital Operating Model Development for a Global Paints Manufacturing firm in India",
+        "Digital Strategy Road map and Digital Operating Model Development for a leading Sugar manufacturing firm in India",
+        "Digital Strategy Road map and Digital Operating Model Development for one of India's leading pharmaceutical firm",
+        "Innovation and Digital Centre of Excellence (CoE) Strategy for one of the leading pharmaceutical organisation in India"
+      ]
+    },
+    {
+      "company": "Motorola Solutions",
+      "role": "Data Analyst Intern",
+      "dates": "November 2020 - January 2021 (3 months)",
+      "location": "Bengaluru, Karnataka, India",
+      "responsibilities": [
+        "Using Python, SQL, and Excel I developed and learnt the reporting for IDAP and IDAPOneUI project",
+        "Demonstrated knowledge on ELK stack (Elasticsearch, Logstash, Kibana)",
+        "Created material such as User Guide, product features, Video of Metrics Monitoring Solution",
+        "Designing logos and UI icons for IDAPOneUI"
+      ]
+    }
+  ],
+  "projects": [],
+  "achievements": [],
+  "awards": [
+    "Dazzling Debut Award – Issued by PwC India in Digital Strategy for contributing to projects related Digital Strategy and IT Operating Model Design.",
+    "2nd Place at INNOVENTURE under E-Summit'21- South India's biggest entrepreneurial competition"
+  ],
+  "skills": {
+    "People": [
+      "IT Operating Model Design",
+      "IT Governance Model Re-design (COBIT)",
+      "C-Suite Stakeholder Management"
+    ],
+    "Process & Frameworks": [
+      "Enterprise Architecture (TOGAF)",
+      "Digital / IT Strategy Design",
+      "Application Portfolio Rationalization",
+      "IT Due Diligence",
+      "Post Merger Integration Strategy",
+      "IT Capabilities Assessment (ITIL & COBIT)",
+      "IT Function Key Metrics Benchmarking",
+      "Application and Integration Architecture",
+      "Zero Trust Security Architecture",
+      "ITSM Process Re-design (ITIL v4)",
+      "Digital Maturity Assessment"
+    ],
+    "Technology": [
+      "Enterprise Architecture Tool (ABACUS, MEGA Hopex, Bizzdesign)",
+      "Microsoft Office Suite"
+    ],
+    "Languages": [
+      "English (Professional Working)"
+    ]
+  },
+  "education": [
+    {
+      "school": "Vellore Institute of Technology",
+      "degree": "Bachelor of Engineering - BE, Electronics and Communications Engineering",
+      "dates": "July 2018 - June 2022"
+    }
+  ],
+  "certifications": [
+    "The Open Group Certified: TOGAF® Enterprise Architecture Practitioner Level 1 & Level 2",
+    "ITIL v4 Foundation"
+  ],
+  "extra": [
+    "Professional journey encompasses collaborations with domestic & international clients in sectors such as Healthcare, FMCG, Real Estate, Textiles, Airports, BFSI, Pharma, healthcare, financial services, etc."
+  ]
+}
