@@ -9,15 +9,16 @@ import resumeData from '@/data/resume.json';
 const specializations = [
     'Digital Strategy',
     'Enterprise Architecture',
+    'Cloud & Hybrid-Cloud',
+    'AI Readiness',
     'IT Operating Model',
     'IT M&A',
-    'Application Portfolio Rationalization',
 ];
 
 const stats = [
     {
-        value: '4+',
-        label: 'Years of experience in IT Strategy, Enterprise Architecture and IT Operating Model Projects',
+        value: '4.5+',
+        label: 'Years of experience in Enterprise Architecture, Cloud & AI, IT Strategy and IT Operating Model projects',
     },
     {
         value: '10+',

@@ -45,7 +45,7 @@ export const BlogNavbar: React.FC<BlogNavbarProps> = ({ showAdmin }) => {
                         </Link>
                     )}
                     <a
-                        href="/Vrishank_Mahajan_EA_Resume_Feb_2026.pdf"
+                        href="/Vrishank_Mahajan_Cloud_AI_EA_Resume.pdf"
                         download
                         className="flex items-center gap-2 px-4 py-2 text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-500 rounded-full transition-all"
                     >

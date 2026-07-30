@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Users, Workflow, Monitor, GraduationCap, Globe } from 'lucide-react';
+import { Users, Workflow, Monitor, GraduationCap, Globe, Cloud } from 'lucide-react';
 import resumeData from '@/data/resume.json';
 
 const categoryConfig: Record<string, { icon: React.ReactNode; color: string; borderColor: string }> = {
@@ -15,6 +15,11 @@ const categoryConfig: Record<string, { icon: React.ReactNode; color: string; bor
         icon: <Workflow size={18} />,
         color: 'text-indigo-400',
         borderColor: 'border-indigo-500/30',
+    },
+    'Cloud & AI': {
+        icon: <Cloud size={18} />,
+        color: 'text-cyan-400',
+        borderColor: 'border-cyan-500/30',
     },
     'Technology': {
         icon: <Monitor size={18} />,

@@ -99,7 +99,7 @@ export const Navbar = () => {
                         </a>
                         {/* Resume download */}
                         <a
-                            href="/Vrishank_Mahajan_EA_Resume_Feb_2026.pdf"
+                            href="/Vrishank_Mahajan_Cloud_AI_EA_Resume.pdf"
                             download
                             className="flex items-center gap-2 px-4 sm:px-5 py-2 text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-500 rounded-full transition-all duration-300 hover:shadow-[0_0_20px_rgba(99,102,241,0.4)] hover:-translate-y-0.5"
                         >
@@ -158,7 +158,7 @@ export const Navbar = () => {
                                 Blog
                             </motion.a>
                             <motion.a
-                                href="/Vrishank_Mahajan_EA_Resume_Feb_2026.pdf"
+                                href="/Vrishank_Mahajan_Cloud_AI_EA_Resume.pdf"
                                 download
                                 initial={{ opacity: 0, y: 20 }}
                                 animate={{ opacity: 1, y: 0 }}

@@ -1,9 +1,9 @@
 {
   "basics": {
     "name": "Vrishank Mahajan",
-    "title": "Digital Strategy Consultant",
-    "fullTitle": "Digital Strategy Consultant | Enterprise Architect | Technology Strategy | IT Operating Model | CIO Advisory | IT M&A",
-    "summary": "As a Digital Strategy Consultant at Deloitte, I consult organizations to build their digital strategy. I am a seasoned consultant and certified Enterprise Architect at Deloitte's Digital Strategy practice, based in Gurgaon, India, bringing over 4 years of expertise in projects in India & Middle East of Digital Strategy development, IT Operating Model Design, Enterprise Architecture, IT Mergers & Acquisitions, and Post-Merger Integration Strategy.",
+    "title": "Digital Strategy Consultant | Cloud & AI Enterprise Architect",
+    "fullTitle": "Digital Strategy Consultant | Enterprise Architect | Cloud & Hybrid-Cloud Architecture | AI Readiness | IT Operating Model | CIO Advisory | IT M&A",
+    "summary": "Vrishank Mahajan is a TOGAF certified Enterprise Architect at Deloitte's Digital Strategy practice, based in Gurgaon, India, bringing with him 4.5 years in projects of Enterprise Architecture, IT Strategy development, IT Operating Model Design, Cloud & AI readiness, and IT M&A. His professional journey encompasses collaborations with clients in India & Middle East across sectors such as Banking, Healthcare, FMCG, and Pharma. In this capacity, he provides strategic counsel to C-Suite executives on how digital technology impacts their modern-day demands of the business.",
     "location": "Gurugram, Haryana, India",
     "email": "vrishank00@gmail.com",
     "phone": "09650010338",
@@ -15,23 +15,26 @@
     {
       "company": "Deloitte India",
       "role": "Digital Strategy Consultant",
-      "dates": "June 2025 - Present (10 months)",
+      "dates": "June 2025 - Present",
       "location": "Gurugram, Haryana, India",
       "responsibilities": [
-        "Responsible for Enterprise Architecture and IT strategy engagements in the middle east region",
-        "Skills in crafting IT Strategy roadmaps and IT Operating Model using industry frameworks like ITIL, COBIT and APQC in multiple industries",
-        "Craft Enterprise Architecture design and roadmaps for enabling cost optimization in terms of people, process & technology using the TOGAF industry standard framework."
+        "Responsible for Enterprise Architecture, Cloud and IT strategy engagements in the Middle East region",
+        "Lead Hybrid Cloud strategy, cloud migration & workload design, Cloud FinOps and cloud suitability assessments for enterprise clients",
+        "Craft Enterprise Architecture design and roadmaps for enabling cost optimization across people, process & technology using the TOGAF industry standard framework",
+        "Build foundations in LLM, RAG solutions and vector DBs to complement the enterprise architecture practice with AI readiness"
       ],
       "projects": [
-        "Enterprise Architecture Office Operationalization & Implementation for one of the biggest bank of Kingdom of Saudi Arabia, Riyadh (August 25 - April 26)",
-        "Application Assessment, Technology Vendor Evaluation & Selection for one of India's largest diversified conglomerates (June to August 25)"
+        "Hybrid Cloud Strategy and AI readiness assessment for infrastructure of one of the government entities of Dubai, UAE (on-site, ongoing)",
+        "Enterprise Architecture Office Operationalization & Implementation for one of the biggest banks of the Kingdom of Saudi Arabia, Riyadh (1 year on-site)",
+        "Infrastructure architecture assessment and target state roadmap creation for one of the biggest banks in the Gulf",
+        "Application Assessment, Technology Vendor Evaluation & Selection for one of India's largest diversified conglomerates"
       ]
     },
     {
       "company": "PwC India",
       "role": "Digital Strategy Consultant",
       "subRole": "Technology Consultant Intern (6 months)",
-      "dates": "January 2022 - June 2025 (3 years 6 months)",
+      "dates": "January 2022 - May 2025 (3 years 4 months)",
       "location": "Gurugram, Haryana, India",
       "projects": [
         "IT Operating Model Design and Operationalization of one of UAE Government's biggest Healthcare Regulator",
@@ -62,16 +65,19 @@
   "achievements": [],
   "awards": [
     "Dazzling Debut Award – Issued by PwC India in Digital Strategy for contributing to projects related Digital Strategy and IT Operating Model Design.",
-    "2nd Place at INNOVENTURE under E-Summit'21- South India's biggest entrepreneurial competition"
+    "2nd Place at Innoventure under E-Summit'21 (South India's biggest entrepreneurial competition, 468 teams) – won a scholarship worth ₹20,000 to ISET, a business conclave held in Singapore."
   ],
   "skills": {
     "People": [
       "IT Operating Model Design",
       "IT Governance Model Re-design (COBIT)",
-      "C-Suite Stakeholder Management"
+      "C-Suite Stakeholder Management",
+      "Cross-Cultural / Global Delivery",
+      "Proposal Writing & Business Development"
     ],
     "Process & Frameworks": [
       "Enterprise Architecture (TOGAF)",
+      "Solution Architecture",
       "Digital / IT Strategy Design",
       "Application Portfolio Rationalization",
       "IT Due Diligence",
@@ -83,6 +89,15 @@
       "ITSM Process Re-design (ITIL v4)",
       "Digital Maturity Assessment"
     ],
+    "Cloud & AI": [
+      "Cloud & Hybrid-Cloud Architecture",
+      "Cloud Migration & Workload Design",
+      "Cloud FinOps",
+      "Cloud Suitability Assessment",
+      "AWS (SAA-C03 in progress)",
+      "AI Readiness (RAG, MCP, LLMs)",
+      "Vector Databases & Model Design"
+    ],
     "Technology": [
       "Enterprise Architecture Tool (ABACUS, MEGA Hopex, Bizzdesign)",
       "Microsoft Office Suite"
@@ -93,9 +108,14 @@
   },
   "education": [
     {
-      "school": "Vellore Institute of Technology",
-      "degree": "Bachelor of Engineering - BE, Electronics and Communications Engineering",
-      "dates": "July 2018 - June 2022"
+      "school": "Vellore Institute of Technology, Vellore",
+      "degree": "Bachelor of Technology (BTech), Electronics and Communications Engineering",
+      "dates": "2018 - 2022"
+    },
+    {
+      "school": "Manav Rachna International, Gurgaon",
+      "degree": "Class 12 (CBSE) - 87%",
+      "dates": "2016 - 2018"
     }
   ],
   "certifications": [
