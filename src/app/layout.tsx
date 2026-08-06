@@ -4,6 +4,7 @@ import './globals.css';
 import AnimatedBackground from '@/components/AnimatedBackground';
 import { CursorTrail } from '@/components/CursorTrail';
 import { ClientLayout } from '@/components/ClientLayout';
+import { Analytics } from '@vercel/analytics/next';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 const spaceGrotesk = Space_Grotesk({ subsets: ['latin'], variable: '--font-space-grotesk' });
@@ -26,6 +27,7 @@ export default function RootLayout({
         <ClientLayout>
           {children}
         </ClientLayout>
+        <Analytics />
       </body>
     </html>
   );
